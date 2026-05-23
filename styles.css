@@ -230,7 +230,10 @@ section { padding: 100px 0; }
   background: var(--accent); margin-top: 6px; flex-shrink: 0;
   box-shadow: 0 0 0 4px var(--accent-soft);
 }
-.tl-dot.edu { background: var(--dark); box-shadow: 0 0 0 4px #e0e4ed; }
+.tl-dot.edu {
+  background: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
 
 .tl-card {
   background: #fff; border-radius: 18px;
@@ -242,7 +245,7 @@ section { padding: 100px 0; }
   text-transform: uppercase; padding: 3px 12px; border-radius: 20px;
 }
 .tl-badge.work { background: var(--accent-soft); color: var(--accent); }
-.tl-badge.edu  { background: #e8eaf6; color: #3949AB; }
+.tl-badge.edu  { background: var(--accent-soft); color: var(--accent); }
 .tl-date { font-size: 0.78rem; font-weight: 500; color: var(--muted); }
 
 .tl-card h3 { font-size: 1.05rem; font-weight: 700; color: var(--dark); margin-bottom: 4px; }
