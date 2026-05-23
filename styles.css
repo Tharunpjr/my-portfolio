@@ -1,8 +1,8 @@
 ﻿*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
 :root {
-  --accent:      #1D1842;
-  --accent-soft: #E8E9F5;
+  --accent:      #E91E63;
+  --accent-soft: #FCE4EC;
   --bg:          #EEF1F5;
   --card:        #FFFFFF;
   --dark:        #1a1a2e;
@@ -136,10 +136,10 @@ section { padding: 100px 0; }
   padding: 12px 28px; background: var(--accent); color: #fff;
   text-decoration: none; border-radius: 28px;
   font-size: 0.88rem; font-weight: 700;
-  box-shadow: 0 6px 20px rgba(29,24,66,.32);
+  box-shadow: 0 6px 20px rgba(233,30,99,.32);
   transition: transform .2s, box-shadow .2s;
 }
-.btn-solid:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(29,24,66,.42); }
+.btn-solid:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(233,30,99,.42); }
 
 /* Resume button â€” same outline family, slightly bolder border */
 .btn-resume {
@@ -153,12 +153,12 @@ section { padding: 100px 0; }
 .photo-frame {
   position: relative; width: 285px; height: 355px;
   border-radius: 28px;
-  box-shadow: 0 20px 60px rgba(29,24,66,.18), var(--shadow);
+  box-shadow: 0 20px 60px rgba(233,30,99,.18), var(--shadow);
   overflow: hidden; border: 4px solid #fff;
 }
 .photo-frame::before {
   content: ''; position: absolute; inset: 0; border-radius: 24px;
-  background: linear-gradient(160deg, rgba(29,24,66,.06) 0%, transparent 60%);
+  background: linear-gradient(160deg, rgba(233,30,99,.06) 0%, transparent 60%);
   z-index: 1; pointer-events: none;
 }
 .photo-frame img {
@@ -195,7 +195,7 @@ section { padding: 100px 0; }
 }
 .bfill {
   height: 100%; width: 0; border-radius: 8px;
-  background: linear-gradient(90deg, var(--accent) 0%, #7B7FB8 100%);
+  background: linear-gradient(90deg, var(--accent) 0%, #f48fb1 100%);
   transition: width 1.3s cubic-bezier(.4,0,.2,1);
 }
 .pct { font-size: 0.75rem; font-weight: 700; color: var(--accent); }
@@ -388,7 +388,7 @@ footer {
   width: 48px; height: 48px; border-radius: 50%;
   background: var(--accent); color: #fff; border: none;
   font-size: 1.4rem; cursor: pointer; z-index: 998;
-  box-shadow: 0 4px 18px rgba(29,24,66,.35);
+  box-shadow: 0 4px 18px rgba(233,30,99,.35);
   opacity: 0; pointer-events: none;
   transition: opacity .3s, transform .2s;
 }
