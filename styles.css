@@ -1,8 +1,8 @@
-*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+﻿*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
 :root {
-  --accent:      #E91E63;
-  --accent-soft: #FCE4EC;
+  --accent:      #7C3AED;
+  --accent-soft: #EDE9FE;
   --bg:          #EEF1F5;
   --card:        #FFFFFF;
   --dark:        #1a1a2e;
@@ -29,7 +29,7 @@ body {
   padding: 0 28px;
 }
 
-/* ── HEADER ─────────────────────────────────────────────── */
+/* â”€â”€ HEADER â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 #header {
   position: fixed; top: 0; left: 0; right: 0; z-index: 999;
   display: flex; align-items: center; justify-content: space-between;
@@ -66,7 +66,7 @@ body {
   font-size: 1.5rem; color: var(--accent); cursor: pointer;
 }
 
-/* ── SECTION COMMON ──────────────────────────────────────── */
+/* â”€â”€ SECTION COMMON â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 section { padding: 100px 0; }
 
 .section-eyebrow {
@@ -80,7 +80,7 @@ section { padding: 100px 0; }
 }
 .accent { color: var(--accent); }
 
-/* ── HERO ────────────────────────────────────────────────── */
+/* â”€â”€ HERO â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .hero {
   min-height: 100vh; display: flex;
   align-items: center; padding-top: 72px;
@@ -136,12 +136,12 @@ section { padding: 100px 0; }
   padding: 12px 28px; background: var(--accent); color: #fff;
   text-decoration: none; border-radius: 28px;
   font-size: 0.88rem; font-weight: 700;
-  box-shadow: 0 6px 20px rgba(233,30,99,.32);
+  box-shadow: 0 6px 20px rgba(124,58,237,.32);
   transition: transform .2s, box-shadow .2s;
 }
-.btn-solid:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(233,30,99,.42); }
+.btn-solid:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(124,58,237,.42); }
 
-/* Resume button — same outline family, slightly bolder border */
+/* Resume button â€” same outline family, slightly bolder border */
 .btn-resume {
   border-width: 2px;
   font-weight: 700;
@@ -153,12 +153,12 @@ section { padding: 100px 0; }
 .photo-frame {
   position: relative; width: 285px; height: 355px;
   border-radius: 28px;
-  box-shadow: 0 20px 60px rgba(233,30,99,.18), var(--shadow);
+  box-shadow: 0 20px 60px rgba(124,58,237,.18), var(--shadow);
   overflow: hidden; border: 4px solid #fff;
 }
 .photo-frame::before {
   content: ''; position: absolute; inset: 0; border-radius: 24px;
-  background: linear-gradient(160deg, rgba(233,30,99,.06) 0%, transparent 60%);
+  background: linear-gradient(160deg, rgba(124,58,237,.06) 0%, transparent 60%);
   z-index: 1; pointer-events: none;
 }
 .photo-frame img {
@@ -170,7 +170,7 @@ section { padding: 100px 0; }
   transform-origin: top center;
 }
 
-/* ── SKILLS ──────────────────────────────────────────────── */
+/* â”€â”€ SKILLS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .skills-section { background: #fff; }
 
 .skills-grid {
@@ -195,7 +195,7 @@ section { padding: 100px 0; }
 }
 .bfill {
   height: 100%; width: 0; border-radius: 8px;
-  background: linear-gradient(90deg, var(--accent) 0%, #f48fb1 100%);
+  background: linear-gradient(90deg, var(--accent) 0%, #c4b5fd 100%);
   transition: width 1.3s cubic-bezier(.4,0,.2,1);
 }
 .pct { font-size: 0.75rem; font-weight: 700; color: var(--accent); }
@@ -212,7 +212,7 @@ section { padding: 100px 0; }
 }
 .ttag:hover { border-color: var(--accent); color: var(--accent); }
 
-/* ── EXPERIENCE ──────────────────────────────────────────── */
+/* â”€â”€ EXPERIENCE â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .experience-section { background: var(--bg); }
 
 .timeline { display: flex; flex-direction: column; gap: 28px; max-width: 780px; }
@@ -249,7 +249,7 @@ section { padding: 100px 0; }
 .tl-card li  { font-size: 0.875rem; color: var(--text); margin-bottom: 6px; }
 .tl-card p   { font-size: 0.875rem; color: var(--text); }
 
-/* ── PROJECTS ────────────────────────────────────────────── */
+/* â”€â”€ PROJECTS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .projects-section { background: #fff; }
 
 .projects-grid {
@@ -323,7 +323,7 @@ section { padding: 100px 0; }
 }
 .btn-outline-lg:hover { background: var(--accent); color: #fff; }
 
-/* ── CERTIFICATIONS ──────────────────────────────────────── */
+/* â”€â”€ CERTIFICATIONS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .certs-section { background: var(--bg); }
 
 .certs-grid {
@@ -348,7 +348,7 @@ section { padding: 100px 0; }
 }
 .cert-date { font-size: 0.75rem; color: var(--muted); margin-top: 2px; }
 
-/* ── CONTACT ─────────────────────────────────────────────── */
+/* â”€â”€ CONTACT â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .contact-section { background: #fff; text-align: center; }
 
 .contact-card {
@@ -375,34 +375,34 @@ section { padding: 100px 0; }
 }
 .contact-links { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
 
-/* ── FOOTER ──────────────────────────────────────────────── */
+/* â”€â”€ FOOTER â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 footer {
   text-align: center; padding: 28px;
   background: var(--dark); color: #666;
   font-size: 0.8rem;
 }
 
-/* ── BACK TO TOP ──────────────────────────────────────────── */
+/* â”€â”€ BACK TO TOP â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .back-to-top {
   position: fixed; bottom: 32px; right: 32px;
   width: 48px; height: 48px; border-radius: 50%;
   background: var(--accent); color: #fff; border: none;
   font-size: 1.4rem; cursor: pointer; z-index: 998;
-  box-shadow: 0 4px 18px rgba(233,30,99,.35);
+  box-shadow: 0 4px 18px rgba(124,58,237,.35);
   opacity: 0; pointer-events: none;
   transition: opacity .3s, transform .2s;
 }
 .back-to-top.visible { opacity: 1; pointer-events: all; }
 .back-to-top:hover   { transform: translateY(-3px); }
 
-/* ── SCROLL ANIMATIONS ───────────────────────────────────── */
+/* â”€â”€ SCROLL ANIMATIONS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .fade-in {
   opacity: 0; transform: translateY(28px);
   transition: opacity .65s ease, transform .65s ease;
 }
 .fade-in.visible { opacity: 1; transform: translateY(0); }
 
-/* ── RESPONSIVE ──────────────────────────────────────────── */
+/* â”€â”€ RESPONSIVE â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 @media (max-width: 960px) {
   .hero-inner {
     grid-template-columns: 1fr;
