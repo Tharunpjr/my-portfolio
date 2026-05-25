@@ -72,7 +72,7 @@ showAllBtn.addEventListener('click', () => {
   });
   showAllBtn.textContent = allShown
     ? 'Show Less ↑'
-    : 'View All 18 Projects ↓';
+    : 'View All 19 Projects ↓';
 
   if (allShown) {
     setTimeout(() => {
